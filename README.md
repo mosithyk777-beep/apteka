@@ -29,11 +29,6 @@
 
 Щоб розгорнути проєкт локально, виконайте наступні кроки:
 
-### 1. Клонування репозиторію
-```bash
-git clone [https://github.com/ВАШ_НІКНЕЙМ/pharmacy.git](https://github.com/ВАШ_НІКНЕЙМ/pharmacy.git)
-cd pharmacy
-
 2. Встановлення залежностей
 composer install
 npm install
